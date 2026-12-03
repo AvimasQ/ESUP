@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta
+      name="description"
+      content="ЭСУП — электронная система учёта посещаемости, расписание и рейтинг студентов"
+    />
+    <title>ЭСУП — электронная система учёта посещаемости</title>
+    <link rel="stylesheet" href="/css/tokens.css?v=11" />
+    <link rel="stylesheet" href="/css/layout.css?v=11" />
+    <link rel="stylesheet" href="/css/components.css?v=11" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-screen">
+        <div class="boot-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+          </svg>
+        </div>
+        <div>Загружаем ЭСУП…</div>
+      </div>
+    </div>
+    <div id="toast-root" class="toast-root"></div>
+    <div id="modal-root"></div>
+    <script type="module" src="/js/app.js?v=11"></script>
+  </body>
+</html>
